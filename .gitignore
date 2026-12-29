@@ -1,0 +1,10 @@
+node_modules/
+dist/
+data/*.db
+data/*.db-*
+data/.jwt_secret
+uploads/apk/*
+uploads/images/*
+!uploads/apk/.gitkeep
+!uploads/images/.gitkeep
+.env
